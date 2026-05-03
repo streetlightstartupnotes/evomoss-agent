@@ -1,0 +1,16 @@
+# Rust
+/target/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data — not for repo
+*.db
+*.db-shm
+*.db-wal
+.evomoss/
